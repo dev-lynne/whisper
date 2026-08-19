@@ -10,3 +10,26 @@ body {
 canvas {
   display: block;
 }
+
+#mic-gate {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #121418;
+  z-index: 100;
+}
+
+#mic-gate button {
+  padding: 12px 18px;
+  border: 2px solid #dee4eb;
+  background: #52d2b0;
+  color: #121418;
+  font: 700 16px system-ui, sans-serif;
+  cursor: pointer;
+}
+
+#mic-gate button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
